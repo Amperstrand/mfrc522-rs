@@ -20,7 +20,7 @@ version = "1.0.0"
 package = "embedded-hal"
 
 [dependencies.heapless]
-version = "0.8.0"
+version = "0.9.4"
 
 [dev-dependencies]
 embedded-hal-mock = { version = "=0.10.0", features = ["eh1"] }
